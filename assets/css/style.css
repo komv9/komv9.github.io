@@ -2,17 +2,17 @@
 
 :root {
   color-scheme: dark;
-  --page: #111311;
-  --page-soft: #171a17;
-  --surface: #1b1e1b;
-  --surface-raised: #202420;
-  --ink: #f0f0e9;
-  --ink-soft: #c0c3b9;
-  --muted: #898e83;
-  --line: #30352f;
-  --accent: #c5f36c;
-  --accent-ink: #171b12;
-  --accent-muted: #9cad78;
+  --page: #080d18;
+  --page-soft: #0d1525;
+  --surface: #111c30;
+  --surface-raised: #16243a;
+  --ink: #edf4ff;
+  --ink-soft: #bdcce0;
+  --muted: #8293ac;
+  --line: #26354c;
+  --accent: #59c7ff;
+  --accent-ink: #071421;
+  --accent-muted: #8b9cff;
   --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
   --sans: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
@@ -33,6 +33,8 @@ html[data-theme="light"] {
   --accent-ink: #fff;
   --accent-muted: #587448;
 }
+
+html[data-theme="light"] { --accent: #087bb5; --accent-muted: #535bc0; }
 
 * { box-sizing: border-box; }
 
